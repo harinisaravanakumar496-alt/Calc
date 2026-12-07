@@ -340,6 +340,7 @@ document.addEventListener("keydown", function(event) {
 
 ```
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 140513" src="https://github.com/user-attachments/assets/c8303950-ec32-4cc1-bc5e-384a33d94e49" />
 
 
 ## RESULT:
